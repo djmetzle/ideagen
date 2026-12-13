@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@astrojs/vue": "^5.1.2",
-    "@picocss/pico": "github:picocss/pico",
+    "@picocss/pico": "^2.1.1",
     "astro": "^5.15.3",
     "sass": "^1.93.3",
     "vue": "^3.5.22"
