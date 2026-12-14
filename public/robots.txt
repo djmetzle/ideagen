@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ideagen.djmetzle.io/sitemap.xml
+Sitemap: https://ideagen.djmetzle.com/sitemap.xml
